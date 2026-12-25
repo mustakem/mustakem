@@ -4,9 +4,7 @@
 
 ### 💻 Developer · 🌐 Web Builder · 🛡️ Exploring Cybersecurity & Machine Learning
 
-📍 Dubai, United Arab Emirates
-
-> *“Be good, do good. The Almighty is watching.”*
+> *“Be good and shall always see good in life. Never hesitate to do good things.”*
 
 </div>
 
@@ -41,10 +39,10 @@
 
 ## 🌐 Connect With Me
 
-[![Website](https://img.shields.io/badge/Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mustakemworld.wixsite.com/mustakemworld)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-mustakem/)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MdMustakem)
-[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/md.mustakem.31)
+[![Website](https://img.shields.io/badge/Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mustakeemworld.wixsite.com/website)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-mustakem-3b493615b/)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Mustakeem_World)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ahmedrumon.niloy.3)
 
 ---
 
