@@ -1,16 +1,55 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mustakem/mustakem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Md. Mustakem
 
-Here are some ideas to get you started:
+### 💻 Developer · 🌐 Web Builder · 🛡️ Exploring Cybersecurity & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Dubai, United Arab Emirates
+
+> *“Be good, do good. The Almighty is watching.”*
+
+</div>
+
+---
+
+## ✨ About Me
+
+- 🔭 I build practical projects for the web and beyond
+- 🌱 I'm exploring **cybersecurity**, **machine learning**, and interactive computer vision
+- 🛠️ I enjoy turning ideas into working software — from e-commerce sites to security tools
+- 🤝 I'm open to collaborating on interesting projects and learning from the community
+- 💬 Ask me about web development, Python, C, and my projects below
+
+## 🧰 Tech I Work With
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+## 🚀 Featured Projects
+
+| Project | What it is |
+| --- | --- |
+| 🛡️ [**CyberShield-Toolkit**](https://github.com/mustakem/CyberShield-Toolkit) | A cybersecurity toolkit built with Python |
+| 🛒 [**ecommerceweb**](https://github.com/mustakem/ecommerceweb) | An e-commerce website built with HTML |
+| 🖱️ [**virtual_mouse**](https://github.com/mustakem/virtual_mouse) | A virtual mouse project in Python |
+| 📈 [**Linear-Regression-ML-Project**](https://github.com/mustakem/Linear-Regression-ML-Project-) | A machine-learning project in Jupyter Notebook |
+| 💻 [**C-Projects**](https://github.com/mustakem/C-Projects) | A collection of C programming projects |
+
+## 🌐 Connect With Me
+
+[![Website](https://img.shields.io/badge/Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mustakemworld.wixsite.com/mustakemworld)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-mustakem/)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MdMustakem)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/md.mustakem.31)
+
+---
+
+<div align="center">
+
+⭐ *Thanks for visiting my profile — feel free to explore my repositories and say hello!* ⭐
+
+</div>
